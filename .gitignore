@@ -1,0 +1,80 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+env/
+venv/
+ENV/
+.env
+.venv
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+.coverage
+.tox/
+nosetests.xml
+coverage.xml
+htmlcov/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IDE specific
+.vscode/
+.idea/
+*.iml
+
+# Virtual environment
+.envrc
+
+# Logs and databases
+*.log
+db.sqlite3
+
+# Docker
+*.dockerignore
+docker-compose.override.yml
+
+# MacOS specific
+.DS_Store
+
+# Windows specific
+Thumbs.db
+Desktop.ini
+
+# PyCharm
+__pycache__/
+*.pyc
+*.pyo
+.idea/
+*.iml
+
+# MyPy cache
+.mypy_cache/
+
+# Profiling data
+.prof
+
+# Local configuration files
+*.env
+*.local
+
+
+*.err
+*.out
+
+
+outputs/
